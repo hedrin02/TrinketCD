@@ -1,0 +1,23 @@
+## Interface: 120001
+## Title: TrinketCD
+## Notes: Track on-use trinket cooldowns on screen.
+## Author: You
+## Version: 1.0.0
+## SavedVariables: IconHUDDB
+## IconTexture: Interface\AddOns\IconHUD\Icon.blp
+
+Libs\LibStub\LibStub.lua
+Libs\LibCustomGlow-1.0\LibCustomGlow-1.0.xml
+
+Namespace.lua
+
+Core\MiniFramework.lua
+Core\IconSlotContainer.lua
+
+Modules\ScreenCDsModule.lua
+
+Config\Migrator.lua
+Config\Config.lua
+Config\ScreenCDs.lua
+
+IconHUD.lua
