@@ -1,10 +1,10 @@
 ## Interface: 120001
 ## Title: TrinketCD
 ## Notes: Track on-use trinket cooldowns on screen.
-## Author: You
+## Author: hedrin
 ## Version: 1.0.0
 ## SavedVariables: TrinketCDDB
-## IconTexture: Interface\AddOns\TrinketCD\Icon.blp
+## IconTexture: Interface\Icons\INV_Jewelry_TrinketPVP_02
 
 Libs\LibStub\LibStub.lua
 Libs\LibCustomGlow-1.0\LibCustomGlow-1.0.xml
