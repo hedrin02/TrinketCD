@@ -7,13 +7,13 @@ World of Warcraft (Retail) addon written in Lua. Tracks on-use trinket cooldowns
 - **Language:** Lua 5.1 (WoW embedded)
 - **API:** WoW Retail API (Interface 120001 / Midnight)
 - **UI framework:** Custom `MiniFramework` (`Core/MiniFramework.lua`) — provides sliders, checkboxes, dropdowns, standalone windows.
-- **Icon rendering:** `IconSlotContainer` (`Core/IconSlotContainer.lua`) — layout engine for spell icons with cooldown swipes, glows, and Masque support.
-- **Saved variables:** `IconHUDDB` (declared in TOC). Accessed via `mini:GetSavedVars()`. Migrated by `Config/Migrator.lua`.
+- **Icon rendering:** `IconSlotContainer` (`Core/IconSlotContainer.lua`) — layout engine for spell icons with cooldown swipes and glows.
+- **Saved variables:** `TrinketCDDB` (declared in TOC). Accessed via `mini:GetSavedVars()`. Migrated by `Config/Migrator.lua`.
 
 ## File Load Order (from TOC)
 
 ```
-Libs → Namespace → Locales → Utils → Core → Modules → Config → IconHUD.lua
+Libs → Namespace → Core → Modules → Config → TrinketCD.lua
 ```
 
 ## Architecture
@@ -41,7 +41,7 @@ Single-panel UI (no tab strip). Collapsible entries with per-icon settings. "Det
 
 ### Test Mode
 - Toggled via the **Test** button in the config title bar or `/trinketcd test`.
-- `TestModeManager` calls module's `:StartTesting()` / `:StopTesting()`.
+- `TrinketCD.lua` calls module's `:StartTesting()` / `:StopTesting()`.
 - Test mode auto-stops on entering combat (`PLAYER_REGEN_DISABLED`).
 
 ### Key APIs Used
@@ -54,5 +54,4 @@ Single-panel UI (no tab strip). Collapsible entries with per-icon settings. "Det
 
 ## Localization
 
-- All user-facing strings go through `L["Key"]`.
-- English defaults in `Locales/enUS.lua` via `L:SetDefaultStrings({})`.
+- All user-facing strings go through `L["Key"]` (passthrough metatable in `Namespace.lua`).

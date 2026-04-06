@@ -3,8 +3,8 @@
 ## Notes: Track on-use trinket cooldowns on screen.
 ## Author: You
 ## Version: 1.0.0
-## SavedVariables: IconHUDDB
-## IconTexture: Interface\AddOns\IconHUD\Icon.blp
+## SavedVariables: TrinketCDDB
+## IconTexture: Interface\AddOns\TrinketCD\Icon.blp
 
 Libs\LibStub\LibStub.lua
 Libs\LibCustomGlow-1.0\LibCustomGlow-1.0.xml
@@ -20,4 +20,4 @@ Config\Migrator.lua
 Config\Config.lua
 Config\ScreenCDs.lua
 
-IconHUD.lua
+TrinketCD.lua

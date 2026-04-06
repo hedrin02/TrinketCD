@@ -40,7 +40,7 @@ end
 
 ---@return Db
 function M:GetAndUpgradeDb()
-	if IconHUDDB == nil then
+	if TrinketCDDB == nil then
 		return mini:GetSavedVars(dbDefaults)
 	end
 
